@@ -1,0 +1,14 @@
+{
+  "name": "@forge/api-client",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {
+    "@forge/contracts": "git+https://github.com/linjiewu350-commits/forge-contracts.git#main"
+  },
+  "description": "浏览器 / CLI 共用的最小 HTTP 客户端"
+}
